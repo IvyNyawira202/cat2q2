@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marine Life Machinery Ltd.</title>
+    <style>
+        /* Global reset & base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+            background: #eef5f9;
+            color: #0b2a3b;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page {
+            max-width: 1100px;
+            width: 100%;
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 12px 30px rgba(0, 20, 30, 0.15);
+            padding: 2rem 2.5rem;
+            transition: 0.2s;
+        }
+
+        /* main heading — no underline */
+        h1 {
+            text-align: center;
+            font-size: 2.6rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: #0d3b4f;
+            margin-top: 0.2rem;
+            margin-bottom: 1.2rem;
+            /* removed border-bottom */
+        }
+
+        /* logo container */
+        .logo-wrapper {
+            display: flex;
+            justify-content: center;
+            margin: 0.5rem 0 1.8rem 0;
+        }
+
+        .logo-wrapper img {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+            border-radius: 24px;
+            background: #f0f9fe;
+            padding: 6px;
+            box-shadow: 0 6px 14px rgba(0, 40, 60, 0.12);
+            transition: transform 0.2s ease;
+        }
+
+        .logo-wrapper img:hover {
+            transform: scale(1.02);
+        }
+
+        /* section headings — no underline */
+        h2 {
+            font-size: 1.9rem;
+            font-weight: 600;
+            color: #1e5a6b;
+            margin: 2rem 0 1rem 0;
+            /* removed border-bottom */
+        }
+
+        /* vessel list (ordered) */
+        .vessels-list {
+            margin-top: 0.5rem;
+            margin-bottom: 1rem;
+            padding-left: 1.2rem;
+        }
+
+        .vessels-list > li {
+            font-weight: 600;
+            font-size: 1.2rem;
+            color: #003153;
+            margin-top: 0.9rem;
+            margin-bottom: 0.3rem;
+            list-style-type: decimal;
+        }
+
+        /* nested unordered lists for specs */
+        .vessels-list ul {
+            margin-top: 0.2rem;
+            margin-bottom: 0.3rem;
+            padding-left: 2rem;
+            list-style-type: disc;
+        }
+
+        .vessels-list ul li {
+            font-weight: 400;
+            font-size: 1rem;
+            color: #1d3c4a;
+            margin-bottom: 0.2rem;
+            line-height: 1.5;
+        }
+
+        .vessels-list ul li::marker {
+            color: #3a8ba0;
+        }
+
+        /* services list (unordered) */
+        .services-list {
+            margin-top: 0.5rem;
+            margin-bottom: 1.8rem;
+            padding-left: 2rem;
+            list-style-type: disc;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem 1.8rem;
+            background: #f6fafd;
+            padding: 1.2rem 2rem;
+            border-radius: 28px;
+            border: 1px solid #d7e7ef;
+        }
+
+        .services-list li {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #134c5e;
+            padding: 0.1rem 0;
+            list-style-type: circle;
+        }
+
+        .services-list li::marker {
+            color: #2b7a8f;
+            font-size: 1.2rem;
+        }
+
+        /* fine spacing & responsive */
+        @media (max-width: 600px) {
+            .page {
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            h2 {
+                font-size: 1.6rem;
+            }
+            .services-list {
+                flex-direction: column;
+                gap: 0.1rem;
+                padding: 1rem 1.5rem;
+            }
+            .vessels-list > li {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* footer note */
+        .footer-note {
+            margin-top: 1.8rem;
+            font-size: 0.9rem;
+            color: #4d6e7c;
+            text-align: center;
+            border-top: 1px solid #d0e2ea;
+            padding-top: 1.2rem;
+        }
+
+        .footer-note i {
+            font-style: normal;
+            background: #d9eaf3;
+            padding: 0.1rem 0.8rem;
+            border-radius: 40px;
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- main heading (no underline) -->
+    <h1>Marine Life Machinery Ltd.</h1>
+
+    <!-- company logo -->
+    <div class="logo-wrapper">
+        <img src="data:image/jpeg;base64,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" alt="Marine Life Machinery Logo" width="150" height="150">
+    </div>
+
+    <!-- Marine Vessels section -->
+    <h2> Marine Vessels</h2>
+
+    <ol class="vessels-list">
+        <!-- 1. Cargo Ship -->
+        <li>Cargo Ship
+            <ul>
+                <li>Capacity: 60,000 Tonnes</li>
+                <li>Length: 280 m</li>
+                <li>Engine Power: 35,000 HP</li>
+            </ul>
+        </li>
+        <!-- 2. Fishing Boat -->
+        <li>Fishing Boat
+            <ul>
+                <li>Capacity: 30 Crew Members</li>
+                <li>Length: 18 m</li>
+                <li>Engine Power: 450 HP</li>
+            </ul>
+        </li>
+        <!-- 3. Passenger Ferry -->
+        <li>Passenger Ferry
+            <ul>
+                <li>Capacity: 500 Passengers</li>
+                <li>Maximum Speed: 35 Knots</li>
+                <li>Length: 120 m</li>
+            </ul>
+        </li>
+        <!-- 4. Speed Boat -->
+        <li>Speed Boat
+            <ul>
+                <li>Capacity: 8 Passengers</li>
+                <li>Maximum Speed: 60 Knots</li>
+                <li>Engine Power: 600 HP</li>
+            </ul>
+        </li>
+        <!-- 5. Rescue Boat -->
+        <li>Rescue Boat
+            <ul>
+                <li>Capacity: 15 Persons</li>
+                <li>Emergency Equipment Installed</li>
+                <li>Length: 10 m</li>
+            </ul>
+        </li>
+    </ol>
+
+    <!-- Marine Services section -->
+    <h2> Marine Services</h2>
+
+    <ul class="services-list">
+        <li>Ship Construction</li>
+        <li>Ship Repair and Maintenance</li>
+        <li>Marine Engine Installation</li>
+        <li>Navigation System Installation</li>
+        <li>Offshore Equipment Supply</li>
+        <li>Vessel Inspection</li>
+    </ul>
+</body>
+</html>
